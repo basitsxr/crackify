@@ -1,0 +1,12 @@
+# Ignore downloaded wordlists
+wordlist/rockyou.txt
+
+# Ignore logs
+logs/
+
+# Ignore captures
+target/
+
+# Python cache
+__pycache__/
+*.pyc
