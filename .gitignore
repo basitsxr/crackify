@@ -1,12 +1,21 @@
-# Ignore downloaded wordlists
-wordlist/rockyou.txt
-
-# Ignore logs
-logs/
-
-# Ignore captures
-target/
-
-# Python cache
+# Byte-compiled / optimized / DLL files
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+
+# Pytest and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Crackify operational directories
+logs/*.log
+captures/temp/*
+!captures/temp/.gitkeep
+reports/*.json
+reports/*.md
+
+# Virtual environments
+.venv/
+venv/
+env/
